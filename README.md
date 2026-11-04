@@ -1,5 +1,5 @@
 # minecraft-bedrock-minigame
-Minecraft Bedrock Script APIを用いたゲーム制作・個人開発
+Minecraft Bedrock Script APIを用いたゲーム制作
 Minecraft Bedrock Script API を用いて制作した、マリオカート風の対戦型ミニゲームとカジノで遊べるミニゲームマップです。
 プレイヤー同士がアイテムを使用しながら対戦できるゲームを目指して制作しました。
 
