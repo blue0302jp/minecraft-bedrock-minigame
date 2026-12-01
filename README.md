@@ -46,6 +46,12 @@ AIを活用した開発
 
 ⸻
 
+デモ動画は以下のgoogle driveのフォルダから見れます。
+
+https://drive.google.com/drive/folders/1C-vF9JLkBv2B_x8W0t34biOJ1zCfpkS8?usp=drive_link
+
+
+⸻
 使用素材について
 
 本作品に含まれる一部の3Dモデル・画像テクスチャ素材については、外部配布素材を使用しています。
